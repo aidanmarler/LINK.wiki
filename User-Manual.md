@@ -1,4 +1,3 @@
-# User Manual
 Thank you for using LINK, the language translation app for ISARIC's ARC repository of questions.
 This guide should take you through creating an account, choosing a document to translate, translating segments (words, phrases or paragraphs), and reviewing those translations.
 
