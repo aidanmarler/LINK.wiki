@@ -1,6 +1,8 @@
 Thank you for using LINK, the language translation app for ISARIC's ARC repository of questions.
 This guide should take you through creating an account, choosing a document to translate, translating segments (words, phrases or paragraphs), and reviewing those translations.
 
+[See here for a video tutorial.](https://youtu.be/F82CJoxbI2g)
+
 ### Important notes
 1. **Dual Fluency:** LINK is intended for users who are fluent in at least English and one other language (currently Spanish, French, or Portuguese).
 2. **Every translation matters:** your input will change actual Case Report Forms and Documents with medical application. So please look out for typos and errors big or small.
